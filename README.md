@@ -18,10 +18,10 @@ A minimal, dark code playground for **HTML/CSS/JS**, **JavaScript**, **TypeScrip
 - Works with API keys from **OpenAI**, **Anthropic**, **Gemini** and **OpenRouter**
 
 ## Screenshots
-<img width="500" height="310" src="https://github.com/user-attachments/assets/8217f2cc-4a70-48a7-b285-eb290858cefd" />
-<img width="500" height="310" src="https://github.com/user-attachments/assets/384d584b-ac5e-4aaa-b942-99fe9f147aad" />
-<img width="500" height="310" src="https://github.com/user-attachments/assets/014797ec-6c38-4ca8-ba20-46188ac0f929" />
-<img width="500" height="310" src="https://github.com/user-attachments/assets/6de4bfde-e1ba-427a-bdec-cd7a4ea0b160" />
+<img width="420" height="310" src="https://github.com/user-attachments/assets/8217f2cc-4a70-48a7-b285-eb290858cefd" />
+<img width="420" height="310" src="https://github.com/user-attachments/assets/384d584b-ac5e-4aaa-b942-99fe9f147aad" />
+<img width="420" height="310" src="https://github.com/user-attachments/assets/014797ec-6c38-4ca8-ba20-46188ac0f929" />
+<img width="420" height="310" src="https://github.com/user-attachments/assets/6de4bfde-e1ba-427a-bdec-cd7a4ea0b160" />
 
 
 ## Keyboard shortcuts
